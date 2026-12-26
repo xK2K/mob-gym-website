@@ -40,7 +40,7 @@
   --gray: #a6a6a6; --gray-soft: #c9c7d1; --gold-soft: #ffce5c;
   --hairline: rgba(253,185,39,.3); --hairline-dim: rgba(255,255,255,.1);
   --purple-glow: rgba(124,58,178,.4); --maxw: 1200px;
-  --font-ar-display: 'IBM Plex Sans Arabic', sans-serif;
+  --font-ar-display: 'Alexandria', 'IBM Plex Sans Arabic', sans-serif;
 }
 
 /* ---------- Reset ---------- */
@@ -226,7 +226,7 @@ html[dir="rtl"] .nav__links a::after { transform-origin: 100% 50%; }
   position: absolute; inset: 0;
   background: linear-gradient(to top, rgba(10,10,15,.9) 0%, rgba(10,10,15,.5) 38%, rgba(10,10,15,.18) 70%, rgba(10,10,15,.42) 100%);
 }
-.hero__content { position: relative; width: 100%; padding-top: calc(var(--nav-h) + 48px); padding-bottom: clamp(72px, 10vw, 128px); }
+.hero__content { position: relative; padding-top: calc(var(--nav-h) + 48px); padding-bottom: clamp(72px, 10vw, 128px); }
 .hero__eyebrow, .hero__sub, .hero__cta { opacity: 0; transform: translateY(16px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
 body.is-loaded .hero__eyebrow { opacity: 1; transform: none; transition-delay: .15s; }
 body.is-loaded .hero__sub    { opacity: 1; transform: none; transition-delay: .55s; }
@@ -249,7 +249,7 @@ body.is-loaded .hero__line > span { transform: none; }
 html[lang="ar"] .hero__sub { font-size: 1.05rem; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: .75rem; }
 .hero__scroll {
-  position: absolute; inset-inline-end: var(--gutter); bottom: 44px; display: none; flex-direction: column; align-items: center; gap: .6rem;
+  position: absolute; inset-inline-end: var(--gutter); bottom: 104px; display: none; flex-direction: column; align-items: center; gap: .6rem;
   color: #fff; text-decoration: none; font-size: .62rem; letter-spacing: .22em; text-transform: uppercase;
 }
 .hero__scroll-line { width: 1px; height: 52px; background: rgba(255,255,255,.35); position: relative; overflow: hidden; }
@@ -330,7 +330,7 @@ html[dir="rtl"] .program:hover .program__arrow { transform: translateX(-4px); }
 .coaches { background: var(--bg-2); }
 .coaches__row {
   display: grid; grid-auto-flow: column; grid-auto-columns: min(72vw, 280px); gap: 1rem;
-  overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); -webkit-overflow-scrolling: touch; scrollbar-width: none;
   margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); padding-bottom: .5rem;
 }
 .coaches__row::-webkit-scrollbar { display: none; }
@@ -596,3 +596,47 @@ html[lang="ar"] .session-toast__btn { letter-spacing: 0; text-transform: none; }
 .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: calc(var(--i, 0) * 70ms); }
 .reveal.is-visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
+
+/* ===================================================================
+   Arabic parity — same weight, rhythm and legibility as the English
+   =================================================================== */
+/* Display type: Alexandria is wide and heavy, the Arabic match for Archivo */
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3,
+html[lang="ar"] .marquee span, html[lang="ar"] .menu__links a, html[lang="ar"] .ptable__plan {
+  font-family: var(--font-ar-display);
+}
+html[lang="ar"] h1, html[lang="ar"] h2 { font-weight: 800; line-height: 1.25; }
+html[lang="ar"] h3 { font-weight: 700; line-height: 1.35; }
+html[lang="ar"] .hero__title { font-weight: 900; font-size: clamp(2.7rem, 10.4vw, 8.2rem); line-height: 1.32; margin-bottom: 1.5rem; }
+html[lang="ar"] .hero__line { padding: .06em .08em .1em; margin: -.06em -.08em -.1em; }
+html[lang="ar"] .section__title { font-size: clamp(2rem, 4.5vw, 3.8rem); margin-top: 1.3rem; text-wrap: balance; }
+html[lang="ar"] .shopband h2 { font-size: clamp(2.3rem, 5.2vw, 4.4rem); }
+html[lang="ar"] .cta__text h2 { font-size: clamp(2.2rem, 4.8vw, 4.1rem); }
+html[lang="ar"] .menu__links a { font-size: clamp(1.7rem, 7.4vw, 2.6rem); line-height: 1.3; }
+
+/* Small labels: Arabic has no capitals or tracking, so it needs real size */
+html[lang="ar"] .kicker { font-size: .95rem; font-weight: 700; }
+html[lang="ar"] .nav__links a, html[lang="ar"] .footer__nav a { font-size: .95rem; }
+html[lang="ar"] .hero__eyebrow { font-size: .9rem; }
+html[lang="ar"] .hero__sub { font-size: clamp(1.05rem, 1.5vw, 1.25rem); }
+html[lang="ar"] .hero__scroll { font-size: .8rem; }
+html[lang="ar"] .program__tag, html[lang="ar"] .coach__sport, html[lang="ar"] .photo-card__cap,
+html[lang="ar"] .gallery__tab, html[lang="ar"] .field span, html[lang="ar"] .ptable th,
+html[lang="ar"] .stat__label, html[lang="ar"] .sched__title small { font-size: .88rem; }
+html[lang="ar"] .plan__badge { font-size: .78rem; }
+html[lang="ar"] .plan__row b small, html[lang="ar"] td.num small { font-size: .82rem; }
+html[lang="ar"] .plan__amount small { font-size: .32em; }
+html[lang="ar"] .mobile-bar__btn { font-size: .8rem; }
+html[lang="ar"] .session-toast__btn { font-size: .85rem; }
+html[lang="ar"] .form__note, html[lang="ar"] .footer__copy, html[lang="ar"] .review__tag, html[lang="ar"] .coaches__hint { font-size: .86rem; }
+html[lang="ar"] .section__lead { font-size: 1.12rem; line-height: 1.8; }
+html[lang="ar"] .program__desc, html[lang="ar"] .tile p { font-size: 1rem; line-height: 1.75; }
+html[lang="ar"] .review__text { line-height: 1.85; }
+html[lang="ar"] .sched__time { font-family: var(--font-ar); }
+@media (max-width: 639px) { html[lang="ar"] .ptable td::before { font-family: var(--font-ar); font-size: .82rem; } }
+
+/* Phone numbers and handles always read left to right */
+html[lang="ar"] .field input[type="tel"] { direction: ltr; text-align: right; }
+
+/* long button labels wrap instead of running off small phones */
+@media (max-width: 480px) { .pricing__cta .btn, .reviews__cta .btn { white-space: normal; line-height: 1.35; } }

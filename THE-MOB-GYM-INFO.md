@@ -32,10 +32,10 @@
 3. **Kickboxing — الكيك بوكسينج** — لكمات وركلات، سريعة ومتفجرة.
 4. **Brazilian Jiu-Jitsu — الجيوجيتسو** — مصارعة أرضية، سيطرة وإخضاع.
 5. **Taekwondo — التايكواندو** — ركلات عالية سريعة وانضباط.
-6. **Karate — الكاراتيه** — ضربات دقيقة وانضباط وتركيز.
-7. **Fitness — اللياقة** — قوة ولياقة وتحمّل.
-8. **Gymnastics — الجمباز** — قوة ومرونة وتحكم بالجسم.
-9. **Oriental Dance & Zumba — الرقص الشرقي والزومبا** — كارديو وإيقاع.
+6. **Fitness — اللياقة** — قوة ولياقة وتحمّل.
+7. **Gymnastics — الجمباز** — قوة ومرونة وتحكم بالجسم.
+8. **Oriental Dance — الرقص الشرقي** — للنساء فقط، في الفرعين.
+9. **Zumba — الزومبا** — كارديو وإيقاع، في الفرعين.
 
 ---
 
@@ -94,7 +94,7 @@ Every discipline is led by experienced fighters and certified instructors.
 | `images/coaches/coach-2.jpg` | كوتش عبد الرؤوف — Coach Abdul Raouf | Kickboxing |
 | `images/coaches/coach-3.jpg` | كوتش ناصر — Coach Nasser | Kickboxing |
 | `images/coaches/coach-4.jpg` | كوتش بلال — Coach Bilal | Brazilian Jiu-Jitsu |
-| `images/coaches/coach-5.jpg` | كوتش محمد شعبان — Coach Mohammed Shaaban | Karate |
+| `images/coaches/oriental-dance.svg` (رسم) | كوتش رحاب — Coach Rehab | Oriental Dance (women only) |
 
 > ⏳ بانتظار: النبذة التعريفية (bio) لكل مدرب.
 > ℹ️ ملاحظة على الصور: `images/gallery/gear.jpg` = صورة القفص، و`images/gallery/cage.jpg` = رف المعدات (الأسماء معكوسة).
