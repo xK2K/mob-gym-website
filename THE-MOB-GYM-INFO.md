@@ -26,16 +26,15 @@
 
 ---
 
-## 🥋 الرياضات / Sports (9)
+## 🥋 الرياضات / Sports (8)
 1. **Boxing — الملاكمة** — ضرب باليدين، حركة قدمين وتوقيت.
 2. **Muay Thai — المواي تاي** — فن الأطراف الثمانية (قبضات · أكواع · ركب · سيقان).
 3. **Kickboxing — الكيك بوكسينج** — لكمات وركلات، سريعة ومتفجرة.
 4. **Brazilian Jiu-Jitsu — الجيوجيتسو** — مصارعة أرضية، سيطرة وإخضاع.
-5. **Taekwondo — التايكواندو** — ركلات عالية سريعة وانضباط.
-6. **Fitness — اللياقة** — قوة ولياقة وتحمّل.
-7. **Gymnastics — الجمباز** — قوة ومرونة وتحكم بالجسم.
-8. **Oriental Dance — الرقص الشرقي** — للنساء فقط، في الفرعين.
-9. **Zumba — الزومبا** — كارديو وإيقاع، في الفرعين.
+5. **Fitness — اللياقة** — قوة ولياقة وتحمّل.
+6. **Gymnastics — الجمباز** — قوة ومرونة وتحكم بالجسم.
+7. **Oriental Dance — الرقص الشرقي** — للنساء فقط، في الفرعين.
+8. **Zumba — الزومبا** — كارديو وإيقاع، في الفرعين.
 
 ---
 
@@ -90,7 +89,7 @@ Every discipline is led by experienced fighters and certified instructors.
 
 | الصورة / Photo | الاسم / Name | الرياضة / Sport |
 |---|---|---|
-| `images/coaches/coach-1.jpg` | كوتش معاذ — Coach Muath | Taekwondo |
+| `images/coaches/coach-1.jpg` | كوتش معاذ — Coach Muath | — |
 | `images/coaches/coach-2.jpg` | كوتش عبد الرؤوف — Coach Abdul Raouf | Kickboxing |
 | `images/coaches/coach-3.jpg` | كوتش ناصر — Coach Nasser | Kickboxing |
 | `images/coaches/coach-4.jpg` | كوتش بلال — Coach Bilal | Brazilian Jiu-Jitsu |
