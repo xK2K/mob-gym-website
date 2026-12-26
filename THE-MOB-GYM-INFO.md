@@ -54,6 +54,7 @@
 |---|
 | 3:00 – 4:00 PM |
 | 6:00 – 9:00 PM |
+| 3:00 – 9:00 PM — الرقص الشرقي (نساء) / Oriental Dance (women) |
 
 ---
 
@@ -62,7 +63,7 @@
 ### الاشتراكات / Memberships
 | المدة / Duration | 3 أيام/أسبوع · 3 days/wk | 6 أيام/أسبوع · 6 days/wk |
 |---|---|---|
-| شهر / 1 Month | 500 | 700 |
+| شهر / 1 Month | 550 | 750 |
 | 3 أشهر / 3 Months | 1300 | 1700 |
 | 6 أشهر / 6 Months | 2200 | 3000 |
 | سنة / 1 Year (Best Value) | — | **5200** (وصول كامل) |
@@ -89,7 +90,7 @@ Every discipline is led by experienced fighters and certified instructors.
 
 | الصورة / Photo | الاسم / Name | الرياضة / Sport |
 |---|---|---|
-| `images/coaches/coach-1.jpg` | كوتش معاذ — Coach Muath | — |
+| `images/coaches/coach-1.jpg` | كوتش معاذ — Coach Muath | Muay Thai |
 | `images/coaches/coach-2.jpg` | كوتش عبد الرؤوف — Coach Abdul Raouf | Kickboxing |
 | `images/coaches/coach-3.jpg` | كوتش ناصر — Coach Nasser | Kickboxing |
 | `images/coaches/coach-4.jpg` | كوتش بلال — Coach Bilal | Brazilian Jiu-Jitsu |
@@ -125,4 +126,4 @@ Gloves · Head Guard · BJJ Gi · Shin Guards · Rashguard · Gym Bag.
 - [ ] صور حصص الأطفال (إن وُجدت)
 
 ---
-*آخر تحديث / Last updated: 2026-06-26*
+*آخر تحديث / Last updated: 2026-12-26*
